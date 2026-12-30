@@ -1,8 +1,15 @@
 import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
-  /* config options here */
-  reactCompiler: true,
+  redirects() {
+    return [
+      {
+        source: '/category',
+        destination: '/category/men',
+        permanent: true,
+      },
+    ]
+  },  reactCompiler: true,
   turbopack: {
     rules: {
       "*.css": {

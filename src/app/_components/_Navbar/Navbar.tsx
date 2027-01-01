@@ -30,7 +30,7 @@ export default function Navbar() {
                 </div>
                 <div>
                     <button className='bg-green-300 py-3 px-4 rounded-full font-black border-2 border-white'>
-                        Start Now
+                        Start Now 
                     </button>
                 </div>
             </div>

@@ -2,11 +2,10 @@
 
 import Link from 'next/link'
 import { usePathname } from 'next/navigation'
-import React from 'react'
 
 export default function Navbar() {
     const path = usePathname()
-  return (
+    return (
     <>
         <nav className='bg-green-400 py-2 rounded-full mt-4'>
             <div className='container flex items-center justify-between mx-auto py-2'>
